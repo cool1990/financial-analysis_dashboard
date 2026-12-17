@@ -6,20 +6,114 @@
     "calendar_quarter": "2026Q4",
     "period_start": "2026-08-31",
     "period_end": "2026-11-30",
-    "release_at_utc": "",
-    "accession": "",
-    "press_release_url": "",
+    "release_at_utc": "2026-12-14T21:15:02.000Z",
+    "accession": "0001193125-26-495937",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/",
     "transcript_source": null,
-    "eps_basis": "non_gaap"
+    "eps_basis": "non_gaap",
+    "sec_form": "8-K",
+    "reporting_currency": "USD"
   },
   "status": {
-    "stage": "backfill_gaap",
+    "stage": "stage1_done",
     "needs_review": false,
     "warnings": [
-      "历史回补：GAAP 来自 SEC companyfacts（data.sec.gov/api/xbrl/companyfacts）。收入和利润优先用 80–100 天的单季事实；没有单季事实时用同一财年起点的累计值相减。经营现金流和资本开支多为年初至今，单季由相邻累计相减。自由现金流 = 经营现金流 − 资本开支（购建固定资产，取绝对值）。毛利率 =（营收 − 营业成本）/ 营收，营业成本用 CostOfRevenue。第四季稀释每股收益没有单季 XBRL 事实，未用全年减九个月倒挤。"
+      "V2: NI/Shares=1.6035 与 GAAP EPS=1.58 差 > 0.02"
     ]
   },
-  "scorecard": [],
+  "scorecard": [
+    {
+      "metric": "revenue",
+      "actual": 22089000000.0,
+      "benchmark": {
+        "value": 21315476850.0,
+        "source": "consensus",
+        "diff": 773523150.0,
+        "diff_pct": 0.03628927259959469,
+        "diff_pp": null
+      },
+      "verdict": "beat",
+      "basis": "gaap"
+    },
+    {
+      "metric": "eps",
+      "actual": 2.04,
+      "benchmark": {
+        "value": 1.89,
+        "source": "consensus",
+        "diff": 0.15000000000000013,
+        "diff_pct": 0.07936507936507944,
+        "diff_pp": null
+      },
+      "verdict": "beat",
+      "basis": "non_gaap"
+    },
+    {
+      "metric": "gross_margin",
+      "actual": null,
+      "benchmark": {
+        "value": null,
+        "source": "none",
+        "diff": null,
+        "diff_pct": null,
+        "diff_pp": null
+      },
+      "verdict": "unknown",
+      "basis": "non_gaap"
+    },
+    {
+      "metric": "operating_margin",
+      "actual": 0.42269908099053827,
+      "benchmark": {
+        "value": null,
+        "source": "none",
+        "diff": null,
+        "diff_pct": null,
+        "diff_pp": null
+      },
+      "verdict": "unknown",
+      "basis": "non_gaap"
+    },
+    {
+      "metric": "fcf",
+      "actual": -24418000000.0,
+      "benchmark": {
+        "value": null,
+        "source": "none",
+        "diff": null,
+        "diff_pct": null,
+        "diff_pp": null
+      },
+      "verdict": "",
+      "basis": "gaap"
+    },
+    {
+      "metric": "next_q_revenue_guidance",
+      "actual": 38.0,
+      "benchmark": {
+        "value": 23360494880.0,
+        "source": "consensus",
+        "diff": -23360494842.0,
+        "diff_pct": -0.9999999983733221,
+        "diff_pp": null
+      },
+      "verdict": "miss",
+      "basis": "gaap"
+    },
+    {
+      "metric": "next_q_eps_guidance",
+      "actual": 2.07,
+      "benchmark": {
+        "value": 2.02,
+        "source": "consensus",
+        "diff": 0.04999999999999982,
+        "diff_pct": 0.024752475247524663,
+        "diff_pp": null
+      },
+      "verdict": "beat",
+      "basis": "non_gaap"
+    }
+  ],
   "price_reaction": {
     "next_day_pct": null,
     "close_before": null,
@@ -34,17 +128,46 @@
       "yoy_pp": null,
       "qoq_pp": null,
       "benchmark": {
+        "value": 21315476850.0,
+        "source": "consensus",
+        "diff": 773523150.0,
+        "diff_pct": 0.03628927259959469,
+        "diff_pp": null
+      },
+      "source_quote": "Total revenues 22,089 100% 16,058 100% 38% 38%",
+      "year_ago": 16058000000.0,
+      "prior_q": 100000000.0
+    },
+    "gross_margin_gaap": {
+      "value": null,
+      "yoy_pct": null,
+      "qoq_pct": null,
+      "yoy_pp": null,
+      "qoq_pp": null,
+      "benchmark": {
         "value": null,
         "source": "none",
         "diff": null,
         "diff_pct": null,
         "diff_pp": null
       },
-      "source_quote": "xbrl:RevenueFromContractWithCustomerExcludingAssessedTax",
-      "comparatives_source": "xbrl"
+      "source_quote": null
     },
-    "gross_margin_gaap": null,
-    "gross_margin_nongaap": null,
+    "gross_margin_nongaap": {
+      "value": null,
+      "yoy_pct": null,
+      "qoq_pct": null,
+      "yoy_pp": null,
+      "qoq_pp": null,
+      "benchmark": {
+        "value": null,
+        "source": "none",
+        "diff": null,
+        "diff_pct": null,
+        "diff_pp": null
+      },
+      "source_quote": null
+    },
     "operating_margin_gaap": {
       "value": 0.3363665172710399,
       "yoy_pct": null,
@@ -58,10 +181,28 @@
         "diff_pct": null,
         "diff_pp": null
       },
-      "source_quote": "xbrl:OperatingIncomeLoss / xbrl:RevenueFromContractWithCustomerExcludingAssessedTax",
-      "comparatives_source": "xbrl"
+      "source_quote": null,
+      "year_ago": 0.29461950429692363,
+      "prior_q": 0.34
     },
-    "operating_margin_nongaap": null,
+    "operating_margin_nongaap": {
+      "value": 0.42269908099053827,
+      "yoy_pct": null,
+      "qoq_pct": null,
+      "yoy_pp": 0.004153807606555204,
+      "qoq_pp": -46.88730091900946,
+      "benchmark": {
+        "value": null,
+        "source": "none",
+        "diff": null,
+        "diff_pct": null,
+        "diff_pp": null
+      },
+      "source_quote": null,
+      "year_ago": 0.41854527338398306,
+      "prior_q": 47.31,
+      "comparatives_source": "press_release"
+    },
     "eps_gaap": {
       "value": 1.58,
       "yoy_pct": -0.24761904761904763,
@@ -75,10 +216,24 @@
         "diff_pct": null,
         "diff_pp": null
       },
-      "source_quote": "xbrl:EarningsPerShareDiluted",
-      "comparatives_source": "xbrl"
+      "source_quote": "Diluted $1.58 $2.10",
+      "year_ago": 2.1
     },
-    "eps_nongaap": null,
+    "eps_nongaap": {
+      "value": 2.04,
+      "yoy_pct": null,
+      "qoq_pct": null,
+      "yoy_pp": null,
+      "qoq_pp": null,
+      "benchmark": {
+        "value": 1.88956,
+        "source": "consensus",
+        "diff": 0.15044000000000013,
+        "diff_pct": 0.07961641863714311,
+        "diff_pp": null
+      },
+      "source_quote": "Q2 GAAP earnings per share of $1.58 and Q2 Non-GAAP earnings per share of $2.04."
+    },
     "operating_cash_flow": {
       "value": 6407000000.0,
       "yoy_pct": 2.101161665053243,
@@ -92,8 +247,8 @@
         "diff_pct": null,
         "diff_pp": null
       },
-      "source_quote": "xbrl:NetCashProvidedByUsedInOperatingActivities (2026-08-31→2026-11-30 累计相减)",
-      "comparatives_source": "xbrl"
+      "source_quote": null,
+      "prior_q": 29510000000.0
     },
     "capex": {
       "value": 30825000000.0,
@@ -108,8 +263,8 @@
         "diff_pct": null,
         "diff_pp": null
       },
-      "source_quote": "xbrl:PaymentsToAcquirePropertyPlantAndEquipment (2026-08-31→2026-11-30 累计相减)",
-      "comparatives_source": "xbrl"
+      "source_quote": null,
+      "prior_q": 59324000000.0
     },
     "fcf": {
       "value": -24418000000.0,
@@ -124,30 +279,25 @@
         "diff_pct": null,
         "diff_pp": null
       },
-      "source_quote": "xbrl:NetCashProvidedByUsedInOperatingActivities (2026-08-31→2026-11-30 累计相减) − abs(xbrl:PaymentsToAcquirePropertyPlantAndEquipment (2026-08-31→2026-11-30 累计相减))",
-      "comparatives_source": "xbrl"
+      "source_quote": null,
+      "prior_q": -29814000000.0
     },
-    "kpis": {},
-    "operating_income_gaap": {
-      "value": 7430000000.0,
-      "yoy_pct": 0.5704924963009934,
-      "qoq_pct": 0.10434007134363853,
-      "yoy_pp": null,
-      "qoq_pp": null,
-      "benchmark": {
-        "value": null,
-        "source": "none",
-        "diff": null,
-        "diff_pct": null,
-        "diff_pp": null
+    "kpis": {
+      "cloud_revenue": {
+        "raw": "14,328",
+        "unit": "millions",
+        "source_quote": "Cloud $14,328 65% $7,977 50% 80% 80%"
       },
-      "source_quote": "xbrl:OperatingIncomeLoss",
-      "comparatives_source": "xbrl"
+      "rpo": {
+        "raw": "638",
+        "unit": "billions",
+        "source_quote": "Remaining Performance Obligations, or RPO, ended the quarter at $638 billion, up $115 billion year-over-year."
+      }
     },
     "net_income_gaap": {
       "value": 4958000000.0,
-      "yoy_pct": -0.19185004074979625,
-      "qoq_pct": 0.04159663865546218,
+      "yoy_pct": null,
+      "qoq_pct": null,
       "yoy_pp": null,
       "qoq_pp": null,
       "benchmark": {
@@ -157,17 +307,587 @@
         "diff_pct": null,
         "diff_pp": null
       },
-      "source_quote": "xbrl:NetIncomeLoss",
-      "comparatives_source": "xbrl"
+      "source_quote": "NET INCOME $4,958 22% $6,135 38% (19%) (19%)"
     }
   },
   "drivers": {
-    "stage": 0,
-    "metrics": [],
-    "status": "历史回补不含变动原因"
+    "stage": 1,
+    "metrics": [
+      {
+        "metric": "revenue",
+        "summary": "总收入同比增长38%，主要受云基础设施强劲增长推动，云收入增长80%，其中IaaS增长146%。",
+        "drivers": [
+          {
+            "type": "量",
+            "direction": "+",
+            "is_primary": true,
+            "description": "云基础设施（IaaS）收入增长146%至100亿美元，云应用（SaaS）增长10%至43亿美元，推动总收入增长。",
+            "evidence_quote": "Cloud Infrastructure (IaaS) grew 146% to $10.0 billion and Cloud Applications (SaaS) grew 10% to $4.3 billion.",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          },
+          {
+            "type": "产品或客户结构",
+            "direction": "+",
+            "is_primary": false,
+            "description": "客户从本地部署向云迁移，云收入占比从50%提升至65%，但软件和硬件收入下降。",
+            "evidence_quote": "Software revenues were down 4% to $5.6 billion and Hardware revenues were down 7% to $0.7 billion, reflecting our customers’ continuing migration from on-premises to the Cloud.",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          },
+          {
+            "type": "汇率",
+            "direction": "0",
+            "is_primary": false,
+            "description": "美元和固定汇率下收入增长均为38%，汇率无影响。",
+            "evidence_quote": "Q2 Total Revenues up 38% in USD and constant currency to $22.1 billion",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          }
+        ],
+        "conflicts": []
+      },
+      {
+        "metric": "gross_margin_gaap",
+        "summary": "未提供毛利率数据，无法分析变动原因。",
+        "drivers": [],
+        "conflicts": []
+      },
+      {
+        "metric": "gross_margin_nongaap",
+        "summary": "未提供毛利率数据，无法分析变动原因。",
+        "drivers": [],
+        "conflicts": []
+      },
+      {
+        "metric": "operating_margin_gaap",
+        "summary": "GAAP营业利润率同比上升4.17个百分点至34%，主因云和软件收入高增长带来的经营杠杆，但环比小幅下降。",
+        "drivers": [
+          {
+            "type": "量",
+            "direction": "+",
+            "is_primary": true,
+            "description": "云和软件收入增长推动营业利润增长57%，营业利润率同比提升。",
+            "evidence_quote": "Oracle’s GAAP operating income was up 57% to $7.4 billion and non-GAAP operating income was up 39% to $9.3 billion, driven by continued broad-based demand in Cloud Infrastructure and Cloud Applications.",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          },
+          {
+            "type": "费用投入",
+            "direction": "-",
+            "is_primary": false,
+            "description": "云和软件费用同比增长95%，增速快于收入，部分抵消利润率提升。",
+            "evidence_quote": "Cloud and software 7,783 35% 3,990 25% 95% 96%",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          }
+        ],
+        "conflicts": []
+      },
+      {
+        "metric": "operating_margin_nongaap",
+        "summary": "非GAAP营业利润率同比基本持平，环比大幅下降因前期基数异常高。",
+        "drivers": [
+          {
+            "type": "费用投入",
+            "direction": "-",
+            "is_primary": true,
+            "description": "非GAAP总营业费用同比增长37%，快于收入增长，限制利润率提升。",
+            "evidence_quote": "TOTAL OPERATING EXPENSES $14,659 $(1,907) $12,752 $11,327 $(1,990) $9,337 29% 37% 30% 37%",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          },
+          {
+            "type": "一次性项目",
+            "direction": "+",
+            "is_primary": false,
+            "description": "去年同期非GAAP营业利润率受一次性项目影响，导致同比仅小幅提升。",
+            "evidence_quote": "Fiscal Q2 2026 non-GAAP earnings per share benefited from a $2.7 billion pre-tax gain in the sale of Oracle’s interest in Ampere chip company.",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          }
+        ],
+        "conflicts": []
+      },
+      {
+        "metric": "eps_gaap",
+        "summary": "GAAP每股收益同比下降25%，主因去年同期有出售Ampere股份的一次性收益，且本期税率上升。",
+        "drivers": [
+          {
+            "type": "一次性项目",
+            "direction": "-",
+            "is_primary": true,
+            "description": "去年同期GAAP每股收益包含出售Ampere股份的27亿美元税前收益，本期无此收益。",
+            "evidence_quote": "Fiscal Q2 2026 non-GAAP earnings per share benefited from a $2.7 billion pre-tax gain in the sale of Oracle’s interest in Ampere chip company.",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          },
+          {
+            "type": "费用投入",
+            "direction": "-",
+            "is_primary": false,
+            "description": "云和软件费用同比增长95%，压缩利润。",
+            "evidence_quote": "Cloud and software 7,783 35% 3,990 25% 95% 96%",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          }
+        ],
+        "conflicts": []
+      },
+      {
+        "metric": "eps_nongaap",
+        "summary": "非GAAP每股收益为2.04美元，超出市场预期，主因云基础设施需求强劲推动收入超预期。",
+        "drivers": [
+          {
+            "type": "量",
+            "direction": "+",
+            "is_primary": true,
+            "description": "云基础设施收入增长146%，推动非GAAP每股收益超预期。",
+            "evidence_quote": "Cloud Infrastructure (IaaS) grew 146% to $10.0 billion",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          },
+          {
+            "type": "一次性项目",
+            "direction": "-",
+            "is_primary": false,
+            "description": "剔除去年同期一次性收益后，非GAAP每股收益增长33%。",
+            "evidence_quote": "Non-GAAP earnings per share reached $2.04, up 33% in USD and constant currency (excluding a one-time gain in Q2 FY26)",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          }
+        ],
+        "conflicts": []
+      },
+      {
+        "metric": "operating_cash_flow",
+        "summary": "经营现金流同比增长210%至64亿美元，主因客户预付款大幅增加。",
+        "drivers": [
+          {
+            "type": "其他",
+            "direction": "+",
+            "is_primary": true,
+            "description": "客户预付款增加118.67亿美元，推动经营现金流增长。",
+            "evidence_quote": "Increase in deferred revenues and other liabilities from customer prepayments 11,867 —",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          },
+          {
+            "type": "量",
+            "direction": "+",
+            "is_primary": false,
+            "description": "净收入同比增长7%，支持经营现金流。",
+            "evidence_quote": "NET INCOME $4,958 22% $6,135 38% (19%) (19%)",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          }
+        ],
+        "conflicts": []
+      },
+      {
+        "metric": "capex",
+        "summary": "资本支出同比增长156%至308亿美元，主因提前交付数据中心容量。",
+        "drivers": [
+          {
+            "type": "量",
+            "direction": "+",
+            "is_primary": true,
+            "description": "提前交付数据中心容量导致资本支出加速。",
+            "evidence_quote": "Early delivery of datacenter capacity brought forward related capital expenditures.",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          }
+        ],
+        "conflicts": []
+      },
+      {
+        "metric": "fcf",
+        "summary": "自由现金流为负244亿美元，主因资本支出加速，但公司预计全年资本支出指引不变。",
+        "drivers": [
+          {
+            "type": "量",
+            "direction": "-",
+            "is_primary": true,
+            "description": "资本支出加速导致自由现金流为负。",
+            "evidence_quote": "Free cash flow for the quarter was negative $24.4 billion reflecting the accelerated capital expenditures.",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          }
+        ],
+        "conflicts": []
+      },
+      {
+        "metric": "net_income_gaap",
+        "summary": "GAAP净利润同比下降19%，主因去年同期有一次性收益且本期税率上升。",
+        "drivers": [
+          {
+            "type": "一次性项目",
+            "direction": "-",
+            "is_primary": true,
+            "description": "去年同期非经营收入包含出售Ampere股份的收益，本期非经营收入下降87%。",
+            "evidence_quote": "Non-operating income, net 338 1% 2,668 17% (87%) (87%)",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          },
+          {
+            "type": "费用投入",
+            "direction": "-",
+            "is_primary": false,
+            "description": "云和软件费用同比增长95%，压缩利润。",
+            "evidence_quote": "Cloud and software 7,783 35% 3,990 25% 95% 96%",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          }
+        ],
+        "conflicts": []
+      },
+      {
+        "metric": "kpis.cloud_revenue",
+        "summary": "云收入同比增长80%至143亿美元，主因IaaS增长146%，SaaS增长10%。",
+        "drivers": [
+          {
+            "type": "量",
+            "direction": "+",
+            "is_primary": true,
+            "description": "云基础设施收入增长146%至100亿美元，是云收入增长的主要驱动力。",
+            "evidence_quote": "Cloud Infrastructure (IaaS) grew 146% to $10.0 billion",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          },
+          {
+            "type": "产品或客户结构",
+            "direction": "+",
+            "is_primary": false,
+            "description": "云应用收入增长10%至43亿美元，贡献云收入增长。",
+            "evidence_quote": "Cloud Applications (SaaS) grew 10% to $4.3 billion",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          }
+        ],
+        "conflicts": []
+      },
+      {
+        "metric": "kpis.rpo",
+        "summary": "剩余履约义务同比增长1150亿美元至6380亿美元，主因新签云基础设施合同。",
+        "drivers": [
+          {
+            "type": "量",
+            "direction": "+",
+            "is_primary": true,
+            "description": "新签云基础设施合同总额420亿美元，推动RPO增长。",
+            "evidence_quote": "During the quarter, new Cloud Infrastructure contracts totaling $42 billion were signed with Google, Meta and several other customers.",
+            "source": "press_release",
+            "is_inference": false,
+            "reasoning": "",
+            "quote_unverified": false
+          }
+        ],
+        "conflicts": []
+      }
+    ],
+    "status": null
   },
   "guidance": {
-    "items": [],
+    "items": [
+      {
+        "metric_key": "revenue",
+        "metric_label": "Total revenues",
+        "period": "Q3 FY 2027",
+        "type": "numeric",
+        "low_raw": "36%",
+        "high_raw": "40%",
+        "point_raw": null,
+        "plus_minus_raw": null,
+        "basis": "unspecified",
+        "direction": null,
+        "statement": "管理层预计Q3 FY27总营收按美元计算同比增长36%至40%。",
+        "source": "press_release",
+        "source_quote": "Total revenues are expected to grow between 38% and 42% in constant currency and between 36% and 40% in USD.",
+        "low": 36.0,
+        "mid": 38.0,
+        "high": 40.0,
+        "call_variant": null,
+        "change_vs_prior": null
+      },
+      {
+        "metric_key": "revenue",
+        "metric_label": "Total Cloud revenue",
+        "period": "Q3 FY 2027",
+        "type": "numeric",
+        "low_raw": "75%",
+        "high_raw": "81%",
+        "point_raw": null,
+        "plus_minus_raw": null,
+        "basis": "unspecified",
+        "direction": null,
+        "statement": "管理层预计Q3 FY27云总收入按美元计算同比增长75%至81%。",
+        "source": "press_release",
+        "source_quote": "Total Cloud revenue is expected to grow between 77% and 83% in constant currency and between 75% and 81% in USD.",
+        "low": 75.0,
+        "mid": 78.0,
+        "high": 81.0,
+        "call_variant": null,
+        "change_vs_prior": null
+      },
+      {
+        "metric_key": "eps_nongaap",
+        "metric_label": "Non-GAAP earnings per share",
+        "period": "Q3 FY 2027",
+        "type": "numeric",
+        "low_raw": "$2.03",
+        "high_raw": "$2.11",
+        "point_raw": null,
+        "plus_minus_raw": null,
+        "basis": "non-GAAP",
+        "direction": null,
+        "statement": "管理层预计Q3 FY27非GAAP每股收益按美元计算在2.03至2.11美元之间。",
+        "source": "press_release",
+        "source_quote": "Non-GAAP earnings per share is expected to be between $2.07 and $2.15 in constant currency and between $2.03 and $2.11 in USD.",
+        "low": 2.03,
+        "mid": 2.07,
+        "high": 2.11,
+        "call_variant": null,
+        "change_vs_prior": null
+      },
+      {
+        "metric_key": "revenue",
+        "metric_label": "Total revenue",
+        "period": "fiscal 2027",
+        "type": "numeric",
+        "low_raw": "$90 billion",
+        "high_raw": null,
+        "point_raw": null,
+        "plus_minus_raw": null,
+        "basis": "unspecified",
+        "direction": null,
+        "statement": "管理层继续预计2027财年总营收超过900亿美元。",
+        "source": "press_release",
+        "source_quote": "Oracle continues to expect total revenue above $90 billion",
+        "low": 90000000000.0,
+        "mid": null,
+        "high": null,
+        "call_variant": null,
+        "change_vs_prior": null
+      },
+      {
+        "metric_key": "eps_nongaap",
+        "metric_label": "Non-GAAP earnings per share",
+        "period": "fiscal 2027",
+        "type": "numeric",
+        "low_raw": "$8.10",
+        "high_raw": null,
+        "point_raw": null,
+        "plus_minus_raw": null,
+        "basis": "non-GAAP",
+        "direction": null,
+        "statement": "管理层继续预计2027财年非GAAP每股收益超过8.10美元。",
+        "source": "press_release",
+        "source_quote": "non-GAAP earnings per share above $8.10",
+        "low": 8.1,
+        "mid": null,
+        "high": null,
+        "call_variant": null,
+        "change_vs_prior": null
+      },
+      {
+        "metric_key": "capex",
+        "metric_label": "Capital expenditures",
+        "period": "fiscal 2027",
+        "type": "numeric",
+        "low_raw": "$90 billion",
+        "high_raw": "$95 billion",
+        "point_raw": null,
+        "plus_minus_raw": null,
+        "basis": "unspecified",
+        "direction": null,
+        "statement": "管理层重申2027财年资本支出指引为900亿至950亿美元。",
+        "source": "press_release",
+        "source_quote": "reaffirms its full-year fiscal 2027 capital expenditures guidance of $90 to $95 billion",
+        "low": 90000000000.0,
+        "mid": 92500000000.0,
+        "high": 95000000000.0,
+        "call_variant": null,
+        "change_vs_prior": null
+      },
+      {
+        "metric_key": "other",
+        "metric_label": "Net cash outlay for capital expenditures",
+        "period": "fiscal 2027",
+        "type": "numeric",
+        "low_raw": null,
+        "high_raw": null,
+        "point_raw": "approximately $70 billion",
+        "plus_minus_raw": null,
+        "basis": "unspecified",
+        "direction": null,
+        "statement": "管理层重申2027财年资本支出净现金支出约为700亿美元。",
+        "source": "press_release",
+        "source_quote": "net cash outlay for capital expenditures of approximately $70 billion",
+        "low": 70000000000.0,
+        "mid": 70000000000.0,
+        "high": 70000000000.0,
+        "call_variant": null,
+        "change_vs_prior": null
+      },
+      {
+        "metric_key": "other",
+        "metric_label": "Free cash flow",
+        "period": "2H FY27",
+        "type": "numeric",
+        "low_raw": null,
+        "high_raw": null,
+        "point_raw": "approximately negative $5 billion",
+        "plus_minus_raw": null,
+        "basis": "unspecified",
+        "direction": null,
+        "statement": "管理层预计2027财年下半年自由现金流约为负50亿美元。",
+        "source": "press_release",
+        "source_quote": "the company expects free cash flow in the second half of fiscal 2027 (2H FY27) to be approximately negative $5 billion",
+        "low": 5000000000.0,
+        "mid": 5000000000.0,
+        "high": 5000000000.0,
+        "call_variant": null,
+        "change_vs_prior": null
+      },
+      {
+        "metric_key": "other",
+        "metric_label": "Free cash flow",
+        "period": "second half of fiscal 2028",
+        "type": "directional",
+        "low_raw": null,
+        "high_raw": null,
+        "point_raw": null,
+        "plus_minus_raw": null,
+        "basis": "unspecified",
+        "direction": "up",
+        "statement": "管理层预计在2028财年下半年自由现金流转正。",
+        "source": "press_release",
+        "source_quote": "The company expects to reach free cash flow positive during the second half of its fiscal year 2028",
+        "low": null,
+        "mid": null,
+        "high": null,
+        "call_variant": null,
+        "change_vs_prior": null
+      },
+      {
+        "metric_key": "other",
+        "metric_label": "Free cash flow",
+        "period": "fiscal 2029",
+        "type": "numeric",
+        "low_raw": null,
+        "high_raw": null,
+        "point_raw": "more than $30 billion",
+        "plus_minus_raw": null,
+        "basis": "unspecified",
+        "direction": null,
+        "statement": "管理层目标2029财年自由现金流超过300亿美元。",
+        "source": "press_release",
+        "source_quote": "is targeting more than $30 billion in free cash flow in fiscal year 2029",
+        "low": 30000000000.0,
+        "mid": 30000000000.0,
+        "high": 30000000000.0,
+        "call_variant": null,
+        "change_vs_prior": null
+      },
+      {
+        "metric_key": "revenue",
+        "metric_label": "Total revenue",
+        "period": "fiscal 2030",
+        "type": "numeric",
+        "low_raw": "$225 billion",
+        "high_raw": null,
+        "point_raw": null,
+        "plus_minus_raw": null,
+        "basis": "unspecified",
+        "direction": null,
+        "statement": "管理层继续预计2030财年总营收达到2250亿美元或以上。",
+        "source": "press_release",
+        "source_quote": "Oracle continues to expect total revenue of $225 billion or more in fiscal year 2030",
+        "low": 225000000000.0,
+        "mid": null,
+        "high": null,
+        "call_variant": null,
+        "change_vs_prior": null
+      },
+      {
+        "metric_key": "other",
+        "metric_label": "Upfront cash outlays deferred",
+        "period": "fiscal 2027 through fiscal 2028",
+        "type": "numeric",
+        "low_raw": null,
+        "high_raw": null,
+        "point_raw": "approximately $110 billion",
+        "plus_minus_raw": null,
+        "basis": "unspecified",
+        "direction": null,
+        "statement": "管理层预计在2027财年至2028财年下半年期间递延约1100亿美元的前期现金支出。",
+        "source": "press_release",
+        "source_quote": "Oracle expects to defer approximately $110 billion in upfront cash outlays",
+        "low": 110000000000.0,
+        "mid": 110000000000.0,
+        "high": 110000000000.0,
+        "call_variant": null,
+        "change_vs_prior": null
+      },
+      {
+        "metric_key": "other",
+        "metric_label": "Customer prepayments and vendor financing",
+        "period": "fiscal 2029 and beyond",
+        "type": "qualitative",
+        "low_raw": null,
+        "high_raw": null,
+        "point_raw": null,
+        "plus_minus_raw": null,
+        "basis": "unspecified",
+        "direction": null,
+        "statement": "管理层表示当前合同承诺的客户预付款和供应商融资超过1100亿美元，并将继续抵消资本支出至2029财年及以后。",
+        "source": "press_release",
+        "source_quote": "Current contractually committed customer prepayments and vendor financing are in excess of $110 billion and will continue to offset capital expenditures into FY 2029 and beyond.",
+        "low": null,
+        "mid": null,
+        "high": null,
+        "call_variant": null,
+        "change_vs_prior": null
+      }
+    ],
     "prior_guidance_review": [],
     "vs_consensus": [],
     "analyst_revisions": {
@@ -177,7 +897,30 @@
       "t_plus_7": {},
       "gap_closure": null
     },
-    "industry_outlook": []
+    "industry_outlook": [],
+    "management_eps": {
+      "basis": "non-GAAP",
+      "next_quarter": {
+        "basis": "non-GAAP",
+        "provided": true,
+        "source": "press_release",
+        "guidance_origin": null,
+        "source_quote": "Non-GAAP earnings per share is expected to be between $2.07 and $2.15 in constant currency and between $2.03 and $2.11 in USD.",
+        "period": "FY2027Q3",
+        "metric_key": "eps_nongaap",
+        "display": "$2.03 – $2.11"
+      },
+      "full_year": {
+        "basis": "non-GAAP",
+        "provided": false,
+        "source": null,
+        "guidance_origin": null,
+        "source_quote": null,
+        "period": "FY2027",
+        "metric_key": null,
+        "display": "无"
+      }
+    }
   },
   "qa": {
     "items": [],
